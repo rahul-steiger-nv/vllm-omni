@@ -11,3 +11,5 @@ The source tree is the one tested at commit `565ef1351645b1f0d9535aabddd21014009
 | NVFP4 | [Before](nvfp4-256p-before-off.mp4) | [After](nvfp4-256p-after-requantize.mp4) | [JSON](nvfp4-256p.json) |
 
 Each precision used an initial split control, a packed engine, then an independent split control on the same GPU. All three precisions produced different output across policies. BF16 also produced different output across independent split controls. These data cover one prompt and seed.
+
+[Peak CUDA allocator memory](worker-memory.json) was collected in separate 448×256 diagnostics with the same request settings and one warmup plus three measured requests. Values describe the diffusion worker during a request and exclude model loading. PyTorch was 2.14.0+cu130 and vLLM was 0.34.0.
