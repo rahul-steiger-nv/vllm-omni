@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "sampling": {
+    "height": 720,
+    "width": 1280,
+    "num_frames": 189,
+    "fps": 24,
+    "num_inference_steps": 50,
+    "guidance_scale": 6.0,
+    "flow_shift": 10.0
+  },
+  "note": "Default cosmos-benchmarks prompt/negative prompt and seed42; standard NIM50steps rather than old script35-step default. Dense mask[1,2,22,31,32,33]; sparse60%,first10dense."
+}

@@ -1,0 +1,30 @@
+{
+  "model": "/scratch/fsw/portfolios/coreai/projects/coreai_dlalgo_llm/users/rsteiger/models/nvidia/Cosmos3-Nano",
+  "model_class_name": "Cosmos3OmniDiffusersPipeline",
+  "dtype": "bfloat16",
+  "trust_remote_code": true,
+  "enforce_eager": false,
+  "num_gpus": 1,
+  "vae_fast_path": "channels_last",
+  "cache_backend": "none",
+  "additional_config": {
+    "cosmos3_mixed_precision": {
+      "enabled": false
+    }
+  },
+  "diffusion_attention_config": {
+    "default": {
+      "backend": "FLASH_ATTN"
+    }
+  },
+  "diffusion_compile_granularity": "regional",
+  "model_config": {
+    "guardrails": false,
+    "sound_gen": false
+  },
+  "parallel_config": {
+    "cfg_parallel_size": 1,
+    "ulysses_degree": 1,
+    "vae_patch_parallel_size": 1
+  }
+}
