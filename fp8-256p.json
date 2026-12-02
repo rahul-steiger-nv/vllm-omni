@@ -1,0 +1,74 @@
+{
+  "split-off": {
+    "times": [
+      7.834865531185642,
+      7.776581943035126,
+      7.835619390942156
+    ],
+    "median": 7.834865531185642,
+    "spread": [
+      7.776581943035126,
+      7.835619390942156
+    ],
+    "single_hash": true,
+    "hashes": [
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c"
+    ]
+  },
+  "candidate-requantize": {
+    "times": [
+      7.2758312108926475,
+      7.281055649975315,
+      7.286526520969346
+    ],
+    "median": 7.281055649975315,
+    "spread": [
+      7.2758312108926475,
+      7.286526520969346
+    ],
+    "single_hash": true,
+    "hashes": [
+      "afef90bc01c86aab371fd29871b4e946a620f1fa08707ef8fdb7de6c69ea5ac4",
+      "afef90bc01c86aab371fd29871b4e946a620f1fa08707ef8fdb7de6c69ea5ac4",
+      "afef90bc01c86aab371fd29871b4e946a620f1fa08707ef8fdb7de6c69ea5ac4",
+      "afef90bc01c86aab371fd29871b4e946a620f1fa08707ef8fdb7de6c69ea5ac4"
+    ],
+    "errors_vs_split": {
+      "mae": 0.031260002527407536,
+      "rmse": 0.06582937374311096,
+      "max_abs": 1.0,
+      "different_fraction": 0.930042115949389
+    }
+  },
+  "repeat-off": {
+    "times": [
+      7.824886901071295,
+      7.86883668997325,
+      7.8032887449953705
+    ],
+    "median": 7.824886901071295,
+    "spread": [
+      7.8032887449953705,
+      7.86883668997325
+    ],
+    "single_hash": true,
+    "hashes": [
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c",
+      "86a2a516e2252819eeb2dd353b236e17bbc30786b6ec3beb7e6ee796ab8cca9c"
+    ],
+    "errors_vs_split": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "max_abs": 0.0,
+      "different_fraction": 0.0
+    }
+  },
+  "pct_reduction_vs_before": 7.068530774471626,
+  "pct_reduction_vs_after": 6.950020594182971,
+  "pct_reduction_vs_control_midpoint": 7.009313442563226
+}

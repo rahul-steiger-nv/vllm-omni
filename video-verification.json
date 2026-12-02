@@ -1,0 +1,62 @@
+[
+  {
+    "file": "bf16-256p-after-auto.mp4",
+    "bytes": 2729823,
+    "sha256": "9257ed942fae096b70d7535dfffd84c594ec684bc95389044a175e882d8bbbc9",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  },
+  {
+    "file": "bf16-256p-before-off.mp4",
+    "bytes": 2742759,
+    "sha256": "557bc852f0ac78acb145c0ed077b65f020d0a52d8ea0c2d476cd63366ad1ab2a",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  },
+  {
+    "file": "fp8-256p-after-requantize.mp4",
+    "bytes": 2760091,
+    "sha256": "8f32274ceb6b7141b9a6b501dd9c69c3830c4ea63580317b54262bf5ff0fd973",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  },
+  {
+    "file": "fp8-256p-before-off.mp4",
+    "bytes": 2770518,
+    "sha256": "1ce2484826a9be0d5c33d424a5b60e039e3ba99fe12acc2e010aef48509a40d6",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  },
+  {
+    "file": "nvfp4-256p-after-requantize.mp4",
+    "bytes": 2859962,
+    "sha256": "a376f0ee7083b1b5b5ee3669fbbc12b02910c25cded3de06996c199bdf3294da",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  },
+  {
+    "file": "nvfp4-256p-before-off.mp4",
+    "bytes": 2867269,
+    "sha256": "dc2c9ad96f4cc87d707a0b3a1861cb516f402c4506615d9b13b710dedfdd27e9",
+    "frame_count": 189,
+    "fps": 24,
+    "width": 448,
+    "height": 256,
+    "duration_seconds": 7.875
+  }
+]

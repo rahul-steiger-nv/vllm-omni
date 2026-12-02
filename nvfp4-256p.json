@@ -1,0 +1,70 @@
+{
+  "split": {
+    "seconds": [
+      7.035024907905608,
+      7.085757483961061,
+      7.073671039077453
+    ],
+    "median": 7.073671039077453,
+    "minimum": 7.035024907905608,
+    "maximum": 7.085757483961061,
+    "hashes": [
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a"
+    ]
+  },
+  "requantize": {
+    "seconds": [
+      6.785393439931795,
+      6.780921390047297,
+      6.749458380974829
+    ],
+    "median": 6.780921390047297,
+    "minimum": 6.749458380974829,
+    "maximum": 6.785393439931795,
+    "hashes": [
+      "eebb414270f464b4cbf9fc93f84348bedc6f28d85c9ae458c650ecb5e3672524",
+      "eebb414270f464b4cbf9fc93f84348bedc6f28d85c9ae458c650ecb5e3672524",
+      "eebb414270f464b4cbf9fc93f84348bedc6f28d85c9ae458c650ecb5e3672524",
+      "eebb414270f464b4cbf9fc93f84348bedc6f28d85c9ae458c650ecb5e3672524"
+    ],
+    "vs_first_split": {
+      "hash_equal": false,
+      "equal_count": 3344485,
+      "total": 65028096,
+      "mae": 0.039556527954710916,
+      "rmse": 0.07780806144809745,
+      "max": 1.0,
+      "psnr_db": 22.179508095925343
+    }
+  },
+  "repeat": {
+    "seconds": [
+      6.904522408964112,
+      6.916558971977793,
+      6.9355362369678915
+    ],
+    "median": 6.916558971977793,
+    "minimum": 6.904522408964112,
+    "maximum": 6.9355362369678915,
+    "hashes": [
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a",
+      "f7ee34040b345ad721cfe33e08d5e55028692a7b257d77c928764be18cab236a"
+    ],
+    "vs_first_split": {
+      "hash_equal": true,
+      "equal_count": 65028096,
+      "total": 65028096,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "max": 0,
+      "psnr_db": null
+    }
+  },
+  "control_median": 6.98528057243675,
+  "latency_reduction_pct": 2.925568705083015
+}
